@@ -1,0 +1,7 @@
+{
+  "name": "BeHappy: Your Mental Wellness Companion",
+  "description": "An application designed to support youth mental wellness by providing educational resources, access to professional help, a supportive community, and immediate crisis support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
